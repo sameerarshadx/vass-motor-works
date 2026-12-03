@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>VASS Motor Works · Car Servicing &amp; Repairs, Mallow · (022) 53508</title>
 <meta name="description" content="VASS Motor Works, Ballydaheen Industrial Estate, Mallow. Independent garage since 2011: servicing, diagnostics, brakes, clutches, NCT prep. All makes, specialists in VW, Audi, SEAT, Škoda, BMW and Mercedes. Call (022) 53508.">
+<meta name="theme-color" content="#15171A">
 <meta name="robots" content="noindex, nofollow">
 <meta property="og:image" content="media2/hero-wide.jpg">
-<meta name="theme-color" content="#15171A">
 <link rel="icon" href="media2/logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,7 +15,7 @@
 <style>
 :root{
   --ink:#15171A;--steel:#23272C;--steel2:#30353B;--conc:#EDEEEF;--line:#D9DBDD;--txt:#2B2F34;--mute:#6A7078;
-  --yel:#D62828;--yel2:#E8433A;--accl:#FF5245;--red:#E5342A;--amber:#FFA000;
+  --yel:#CE9A2D;--yel2:#DBA940;--accl:#E0AE45;--gdk:#9A7015;--red:#E5342A;--amber:#FFA000;
   --head:"Archivo",system-ui,sans-serif;--body:"Archivo",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace;
   --pad:clamp(18px,4.6vw,64px);--max:1240px;
 }
@@ -28,15 +28,17 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 h1,h2,h3{font-family:var(--head);font-weight:800;font-stretch:118%;text-transform:uppercase;line-height:1;letter-spacing:-.01em;color:var(--ink)}
 .tag,.btn,.nav,.trust b,.makes span,.vid span,.kit figcaption,.nums b,.sev,.ro>b,.g-score b,.stp i,.note b,.phone{font-stretch:115%}
 h2{font-size:clamp(32px,7.6vw,64px)}
+h2 span{color:var(--gdk)}
+.shop h2 span,.dash h2 span{color:var(--accl)}
 h3{font-size:21px;font-weight:800}
 .in-w{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
-.tag{display:inline-block;font-family:var(--head);font-weight:700;font-size:12px;letter-spacing:.1em;text-transform:uppercase;background:var(--yel);color:#fff;padding:6px 10px 5px;margin-bottom:16px}
+.tag{display:inline-block;font-family:var(--head);font-weight:700;font-size:12px;letter-spacing:.1em;text-transform:uppercase;background:var(--yel);color:var(--ink);padding:6px 10px 5px;margin-bottom:16px}
 .tag.dark{background:var(--ink);color:#fff}
 .lead{font-size:18px;color:var(--mute);max-width:36em;margin-top:16px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 22px;font-family:var(--head);font-weight:800;font-size:15px;letter-spacing:.03em;text-transform:uppercase;border-radius:4px;white-space:nowrap;transition:transform .2s,background .2s,box-shadow .2s}
-.btn-y{background:var(--yel);color:#fff;box-shadow:0 3px 0 #9E1B1B}
+.btn-y{background:var(--yel);color:var(--ink);box-shadow:0 3px 0 #8C6614}
 .btn-y:hover{background:var(--yel2);transform:translateY(-1px)}
-.btn-y:active{transform:translateY(2px);box-shadow:0 1px 0 #9E1B1B}
+.btn-y:active{transform:translateY(2px);box-shadow:0 1px 0 #8C6614}
 .btn-w{border:2px solid #fff;color:#fff}
 .btn-w:hover{background:#fff;color:var(--ink)}
 .btn-d{background:var(--ink);color:#fff}
@@ -59,7 +61,7 @@ h3{font-size:21px;font-weight:800}
 .logo{display:block;width:112px;background:#000;border-radius:4px;overflow:hidden}
 .logo img{width:100%;height:auto}
 .nav{display:none;gap:26px;font-family:var(--head);font-weight:700;font-size:14px;letter-spacing:.04em;text-transform:uppercase}
-.nav a:hover{color:var(--yel)}
+.nav a:hover{color:var(--gdk)}
 .hdr .btn{min-height:44px;font-size:14px;padding:0 16px}
 @media(min-width:960px){.top .addr{display:block}.nav{display:flex}.logo{width:132px}.hdr .in-w{min-height:78px}}
 
@@ -87,10 +89,10 @@ h3{font-size:21px;font-weight:800}
 }
 
 /* makes strip */
-.makes{background:var(--yel);overflow:hidden;border-bottom:3px solid var(--ink)}
+.makes{background:#fff;overflow:hidden;border-bottom:1px solid var(--line);border-top:4px solid var(--yel)}
 .makes-t{display:flex;width:max-content;animation:mq 30s linear infinite}
-.makes span{font-family:var(--head);font-weight:800;font-size:20px;letter-spacing:.02em;text-transform:uppercase;color:#fff;padding:14px 24px;white-space:nowrap;display:flex;align-items:center;gap:26px}
-.makes span:after{content:"";width:8px;height:8px;background:#fff;transform:rotate(45deg)}
+.makes span{font-family:var(--head);font-weight:800;font-size:20px;letter-spacing:.02em;text-transform:uppercase;color:var(--ink);padding:14px 24px;white-space:nowrap;display:flex;align-items:center;gap:26px}
+.makes span:after{content:"";width:8px;height:8px;background:var(--yel);transform:rotate(45deg)}
 @keyframes mq{to{transform:translateX(-50%)}}
 
 /* services */
@@ -128,7 +130,7 @@ h3{font-size:21px;font-weight:800}
 .kit{display:grid;gap:12px;margin-top:40px}
 .kit figure{position:relative;border-radius:6px;overflow:hidden}
 .kit img{width:100%;aspect-ratio:4/3;object-fit:cover}
-.kit figcaption{position:absolute;left:10px;bottom:10px;background:var(--yel);color:#fff;font-family:var(--head);font-weight:800;font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:4px 9px}
+.kit figcaption{position:absolute;left:10px;bottom:10px;background:var(--yel);color:var(--ink);font-family:var(--head);font-weight:800;font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:4px 9px}
 @media(min-width:960px){.shop-top{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end}.vids{margin:40px 0 0;padding:0;overflow:visible}.vid{flex:1}.kit{grid-template-columns:repeat(3,1fr)}}
 
 /* about */
@@ -138,7 +140,7 @@ h3{font-size:21px;font-weight:800}
 .about p.body+p.body{margin-top:12px}
 .nums{display:grid;grid-template-columns:1fr 1fr;gap:2px;margin-top:28px;background:var(--line);border:2px solid var(--line);border-radius:6px;overflow:hidden}
 .nums div{background:#fff;padding:16px}
-.nums b{display:block;font-family:var(--head);font-weight:800;font-size:34px;line-height:1;color:var(--ink)}
+.nums b{display:block;font-family:var(--head);font-weight:800;font-size:34px;line-height:1;color:var(--gdk)}
 .nums span{font-size:14px;color:var(--mute)}
 .about-ph{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .about-ph img{width:100%;height:100%;object-fit:cover;border-radius:6px;aspect-ratio:1}
@@ -190,7 +192,7 @@ h3{font-size:21px;font-weight:800}
 .steps{background:var(--conc);padding:80px 0}
 .st-g{display:grid;gap:12px;margin-top:30px}
 .stp{background:#fff;border-radius:6px;padding:20px;display:grid;grid-template-columns:56px 1fr;gap:4px 14px;align-items:start}
-.stp i{grid-row:1/3;font-style:normal;font-family:var(--head);font-weight:800;font-size:24px;width:52px;height:52px;display:grid;place-items:center;background:var(--yel);color:#fff;border-radius:4px}
+.stp i{grid-row:1/3;font-style:normal;font-family:var(--head);font-weight:800;font-size:24px;width:52px;height:52px;display:grid;place-items:center;background:var(--yel);color:var(--ink);border-radius:4px}
 .stp h3{font-size:20px;padding-top:6px}
 .stp p{color:var(--mute);font-size:16px}
 .note{margin-top:16px;padding:16px 18px;background:var(--ink);color:#fff;border-radius:6px;display:flex;gap:12px;align-items:flex-start;font-size:16px}
@@ -201,14 +203,14 @@ h3{font-size:21px;font-weight:800}
 .visit{padding:80px 0}
 .v-g{display:grid;gap:30px}
 .phone{display:block;font-family:var(--head);font-weight:800;font-size:clamp(38px,10vw,68px);line-height:1;color:var(--ink);margin:12px 0 10px}
-.phone:hover{color:var(--yel)}
+.phone:hover{color:var(--gdk)}
 .addr2{font-size:18px}
 .addr2 small{display:block;color:var(--mute);font-size:15px;margin-top:4px}
 .v-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
 .hrs{margin-top:28px;border:2px solid var(--line);border-radius:6px;overflow:hidden}
 .hrs div{display:flex;justify-content:space-between;padding:11px 16px;border-bottom:1px solid var(--line);font-weight:500}
 .hrs div:last-child{border-bottom:0}
-.hrs div.today{background:var(--yel);font-weight:700;color:#fff}
+.hrs div.today{background:var(--yel);font-weight:700;color:var(--ink)}
 .hrs .cl{color:var(--mute)}
 .map{border-radius:6px;overflow:hidden;border:2px solid var(--line);min-height:340px;position:relative;background:var(--conc)}
 .map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
@@ -272,7 +274,7 @@ h3{font-size:21px;font-weight:800}
 
 <section class="svc" id="services"><div class="in-w">
   <span class="tag rv">Services</span>
-  <h2 class="rv">What we fix</h2>
+  <h2 class="rv">What we <span>fix</span></h2>
   <p class="lead rv">From a routine service to the faults other garages couldn't find. You get told what's wrong, what it costs and what can wait, before we start.</p>
   <div class="svc-grid">
     <article class="card rv"><img src="media2/skoda-lift.jpg" alt="Car raised on a lift for a service" loading="lazy"><div class="card-b"><h3>Car servicing</h3><p>Full and interim services with a written inspection report.</p><ul><li>Oil, filters &amp; fluids</li><li>Service light reset</li><li>Health check report</li></ul></div></article>
@@ -291,7 +293,7 @@ h3{font-size:21px;font-weight:800}
 
 <section class="shop" id="workshop"><div class="in-w">
   <div class="shop-top">
-    <div><span class="tag rv">The workshop</span><h2 class="rv">On the lifts, every day</h2></div>
+    <div><span class="tag rv">The workshop</span><h2 class="rv">On the lifts, <span>every day</span></h2></div>
     <p class="lead rv">A 10,000 sq ft workshop on the Ballydaheen estate with multiple lifts and proper diagnostic equipment, including dealer-level BMW kit.</p>
   </div>
   <div class="vids">
@@ -309,7 +311,7 @@ h3{font-size:21px;font-weight:800}
 <section class="about"><div class="in-w about-g">
   <div>
     <span class="tag dark rv">About VASS</span>
-    <h2 class="rv">Mallow's independent garage since 2011</h2>
+    <h2 class="rv">Mallow's independent garage <span>since 2011</span></h2>
     <p class="body rv">VASS Motor Works opened in a small unit in Ballydaheen on 28 March 2011 and grew into the 10,000 sq ft workshop that's there today.</p>
     <p class="body rv">It's now run by Daniel, who has been on the tools at VASS for well over a decade. Same team, same honest approach: we explain the problem, give you the options and only do the work you've agreed.</p>
     <div class="nums rv">
@@ -328,12 +330,12 @@ h3{font-size:21px;font-weight:800}
 
 <section class="dash" id="lights"><div class="in-w">
   <span class="tag rv">Warning light checker</span>
-  <h2 class="rv">Light on the dash?</h2>
+  <h2 class="rv">Light on <span>the dash?</span></h2>
   <p class="lead rv">Tap the one you're seeing. It tells you what it usually means, if it's safe to drive, and what we'd do.</p>
   <div class="cluster rv" id="cluster">
     <div class="gauges">
-      <div class="gauge"><svg viewBox="0 0 200 200" aria-hidden="true"><g id="tA"></g><line class="needle" id="nA" x1="100" y1="100" x2="100" y2="22" stroke="#FF5245" stroke-width="3" stroke-linecap="round"/><circle cx="100" cy="100" r="7" fill="#1B1E21" stroke="#3A3F45"/></svg><span class="read" id="rA">0.0</span><span class="lbl">RPM x1000</span></div>
-      <div class="gauge"><svg viewBox="0 0 200 200" aria-hidden="true"><g id="tB"></g><line class="needle" id="nB" x1="100" y1="100" x2="100" y2="22" stroke="#FF5245" stroke-width="3" stroke-linecap="round"/><circle cx="100" cy="100" r="7" fill="#1B1E21" stroke="#3A3F45"/></svg><span class="read" id="rB">0</span><span class="lbl">KM/H</span></div>
+      <div class="gauge"><svg viewBox="0 0 200 200" aria-hidden="true"><g id="tA"></g><line class="needle" id="nA" x1="100" y1="100" x2="100" y2="22" stroke="#E0AE45" stroke-width="3" stroke-linecap="round"/><circle cx="100" cy="100" r="7" fill="#1B1E21" stroke="#3A3F45"/></svg><span class="read" id="rA">0.0</span><span class="lbl">RPM x1000</span></div>
+      <div class="gauge"><svg viewBox="0 0 200 200" aria-hidden="true"><g id="tB"></g><line class="needle" id="nB" x1="100" y1="100" x2="100" y2="22" stroke="#E0AE45" stroke-width="3" stroke-linecap="round"/><circle cx="100" cy="100" r="7" fill="#1B1E21" stroke="#3A3F45"/></svg><span class="read" id="rB">0</span><span class="lbl">KM/H</span></div>
     </div>
     <div class="lamps" id="lamps" role="tablist" aria-label="Warning lights"></div>
     <div class="readout" id="readout" aria-live="polite"></div>
@@ -342,7 +344,7 @@ h3{font-size:21px;font-weight:800}
 
 <section class="rev" id="reviews"><div class="in-w">
   <div class="rev-top">
-    <div><span class="tag rv">Reviews</span><h2 class="rv">What customers say</h2></div>
+    <div><span class="tag rv">Reviews</span><h2 class="rv">What customers <span>say</span></h2></div>
     <div class="g-score rv"><b>4.8</b><div><span class="stars">★★★★★</span><small>94 reviews on Google</small></div></div>
   </div>
   <div class="revs">
@@ -357,7 +359,7 @@ h3{font-size:21px;font-weight:800}
 
 <section class="steps"><div class="in-w">
   <span class="tag dark rv">How it works</span>
-  <h2 class="rv">Booking in is easy</h2>
+  <h2 class="rv">Booking in is <span>easy</span></h2>
   <div class="st-g">
     <div class="stp rv"><i>1</i><h3>Ring us</h3><p>Tell us what the car is doing and we'll book you in.</p></div>
     <div class="stp rv"><i>2</i><h3>Drop it in</h3><p>We open at 8am. Early drop-off means same-day work.</p></div>
@@ -370,7 +372,7 @@ h3{font-size:21px;font-weight:800}
 <section class="visit" id="visit"><div class="in-w v-g">
   <div>
     <span class="tag rv">Find us</span>
-    <h2 class="rv">Call or call in</h2>
+    <h2 class="rv"><span>Call</span> or call in</h2>
     <a class="phone rv" href="tel:+3532253508">(022) 53508</a>
     <p class="addr2 rv">Unit 12B, Ballydaheen Industrial Estate<br>Mallow, Co. Cork, P51 N159<small>Wheelchair accessible entrance</small></p>
     <div class="v-btns rv"><a class="btn btn-y" href="tel:+3532253508">Call now</a><a class="btn btn-d" href="https://www.google.com/maps/dir/?api=1&destination=52.1310025,-8.6423232" target="_blank" rel="noopener">Directions</a></div>
